@@ -1,0 +1,111 @@
+{
+  "name": "Matrix Pixel Icons",
+  "version": "1.3.0",
+  "files": [
+    {
+      "id": "resource:LICENSE.txt",
+      "path": "LICENSE.txt",
+      "media_type": "text/plain",
+      "bytes": 1056,
+      "sha256": "1665b231db65b54714f2a434578ce8d0d891386e804efada56f8d6907722d480"
+    },
+    {
+      "id": "resource:README.md",
+      "path": "README.md",
+      "media_type": "text/markdown",
+      "bytes": 542,
+      "sha256": "13ea455007f0c1299547e8b8820a0ea4a98537314293ed4d68d92b23c6286a8b"
+    },
+    {
+      "id": "resource:SKILL.md",
+      "path": "SKILL.md",
+      "media_type": "text/markdown",
+      "bytes": 8619,
+      "sha256": "74c027a9966ca886330d6e9b292dc7163fe41aec6e1aac2b56307377033bffbc"
+    },
+    {
+      "id": "resource:examples/context-memory.svg",
+      "path": "examples/context-memory.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 349,
+      "sha256": "b430ecacfe2b8fc28159cda764d272f559a65a13e49ab0f7ddc161bd2dbf539f"
+    },
+    {
+      "id": "resource:examples/kanban-board.svg",
+      "path": "examples/kanban-board.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 282,
+      "sha256": "acf33ebf9196a1898a70befac4255c5e893b2816a5bdd8a20e715ef1739f839a"
+    },
+    {
+      "id": "resource:examples/knowledge-rag.svg",
+      "path": "examples/knowledge-rag.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 370,
+      "sha256": "d1cfd3de5cc1456a7b72766253cf1222c0a78fc540465b3eafa6a753a1d441bc"
+    },
+    {
+      "id": "resource:examples/neural-brain.svg",
+      "path": "examples/neural-brain.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 552,
+      "sha256": "ecddabab0c590a7c6e99bedc9782af3247c0aa7b1625a5b00033e6056be02906"
+    },
+    {
+      "id": "resource:examples/prompt-command.svg",
+      "path": "examples/prompt-command.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 262,
+      "sha256": "cca45e255764c0bbf6a580bdfc1e8b1efaeaef91041b0b4d83f7943376dbe943"
+    },
+    {
+      "id": "resource:examples/role-permissions.svg",
+      "path": "examples/role-permissions.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 321,
+      "sha256": "f211e6bfda895352c137c11b7556b376ea169a5cd5d1c108444dd7fbffde8b15"
+    },
+    {
+      "id": "resource:examples/token-meter.svg",
+      "path": "examples/token-meter.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 394,
+      "sha256": "c0409a8d52793d1e491f3a55e4162e4f5eeddde6e4cdf60378b510227097c844"
+    },
+    {
+      "id": "resource:examples/workflow-nodes.svg",
+      "path": "examples/workflow-nodes.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 258,
+      "sha256": "01bf12128e65bcdc0703e31029f8839e87a4827e712ae67878b83751cf8faa1f"
+    },
+    {
+      "id": "resource:presets/keyline-grid-16px.svg",
+      "path": "presets/keyline-grid-16px.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 1261,
+      "sha256": "7fa9e7802166d05b0e8b42f9ab9c4fa3eabef0125bf5b0fa439bed3beb315d7e"
+    },
+    {
+      "id": "resource:scripts/icon_audit.py",
+      "path": "scripts/icon_audit.py",
+      "media_type": "text/x-python",
+      "bytes": 32526,
+      "sha256": "8fc4115cfaf54834f1b3fdfa5b752ebd14ed0633a0ddcfd0ebe943e6bf0b2d73"
+    },
+    {
+      "id": "resource:scripts/pixel_compile.py",
+      "path": "scripts/pixel_compile.py",
+      "media_type": "text/x-python",
+      "bytes": 3946,
+      "sha256": "49971b71417bc664b3970c2a71ab2456fe1644b2e32ec9f1c3bfc8b519763eeb"
+    },
+    {
+      "id": "resource:spec.json",
+      "path": "spec.json",
+      "media_type": "application/json",
+      "bytes": 911,
+      "sha256": "2f73083aa577c5fd71be7e465f4a3aef09c7a79892566c31ba78b8f8173fdec0"
+    }
+  ]
+}

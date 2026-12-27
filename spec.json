@@ -1,0 +1,48 @@
+{
+  "name": "matrix-pixel-icons",
+  "display_name": "Matrix Pixel Icons",
+  "version": "1.3.0",
+  "canvas": {
+    "width": 16,
+    "height": 16,
+    "safe_inset": 1
+  },
+  "style": {
+    "audit_mode": "solid",
+    "stroke_weights": [],
+    "linecap": null,
+    "linejoin": null,
+    "color_mode": "monochrome",
+    "pixel_unit": 1
+  },
+  "surfaces": {
+    "light": {
+      "bg": "#FFFFFF",
+      "fg": "#111317"
+    },
+    "dark": {
+      "bg": "#0B0D10",
+      "fg": "#F5F7FA"
+    },
+    "accent": {
+      "bg": "#0B0D10",
+      "fg": "#00E58A"
+    }
+  },
+  "library_size": 70,
+  "optical_scale_tiers": {
+    "square_container": "12x12",
+    "landscape_container": "14x10",
+    "portrait_container": "10x14",
+    "circle_diamond_diagonal": "14x14",
+    "min_visual_span": "10x10"
+  },
+  "ink_density_band": {
+    "min_pct": 16,
+    "max_pct": 28,
+    "target_pixels_on_16x16": [
+      41,
+      72
+    ]
+  }
+}
